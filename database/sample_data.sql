@@ -1,0 +1,16 @@
+-- Sample scheme data. "All" state means a central/national scheme open to every state.
+-- "All" category in eligibility_criteria text is for human reading; category column is specific.
+
+INSERT INTO schemes (name, description, category, state, min_age, max_age, max_income, eligibility_criteria) VALUES
+('PM-Kisan Samman Nidhi', 'Income support of ₹6000/year for small and marginal farmer families.', 'Agriculture', 'All', 18, 100, 200000, 'Must be a small/marginal farmer with cultivable land. Family income should be modest.'),
+('National Scholarship for Higher Education', 'Scholarship covering tuition fees for meritorious students from low-income families.', 'Education', 'All', 17, 25, 250000, 'Must be enrolled in a recognized higher education institution. Family annual income below ₹2,50,000.'),
+('Pradhan Mantri Awas Yojana', 'Financial assistance for construction of pucca houses for economically weaker sections.', 'Housing', 'All', 21, 100, 300000, 'Applicant or family should not own a pucca house. Income criteria as per EWS/LIG category.'),
+('Ayushman Bharat - PMJAY', 'Health insurance cover of ₹5 lakh per family per year for secondary/tertiary hospitalization.', 'Health', 'All', 0, 100, 250000, 'Family must be listed in SECC database as economically vulnerable.'),
+('Tamil Nadu Marriage Assistance Scheme', 'One-time financial assistance for marriage of girls from poor families.', 'Social Welfare', 'Tamil Nadu', 18, 35, 150000, 'Bride must be a resident of Tamil Nadu. Family income below ₹1,50,000 per year.'),
+('Kerala Vidyashree Scholarship', 'Scholarship for economically backward students pursuing professional courses.', 'Education', 'Kerala', 17, 30, 200000, 'Resident of Kerala, enrolled in professional degree course, family income below ₹2,00,000.'),
+('Karnataka Vidyasiri Scholarship', 'Financial aid for SC/ST/OBC students for higher education hostel and mess expenses.', 'Education', 'Karnataka', 17, 28, 220000, 'Resident of Karnataka belonging to SC/ST/OBC category pursuing higher education.'),
+('National Old Age Pension Scheme', 'Monthly pension for senior citizens below poverty line.', 'Social Welfare', 'All', 60, 100, 100000, 'Applicant must be 60 years or older and belong to a BPL household.'),
+('Stand-Up India Scheme', 'Bank loans between ₹10 lakh to ₹1 crore for SC/ST and women entrepreneurs for setting up a greenfield enterprise.', 'Business', 'All', 18, 65, 1000000, 'Must be an SC/ST or woman entrepreneur setting up a new (greenfield) enterprise.'),
+('Maharashtra Farmer Loan Waiver', 'Waiver of agricultural crop loans for small farmers in Maharashtra.', 'Agriculture', 'Maharashtra', 18, 100, 150000, 'Must be a registered farmer in Maharashtra with an outstanding crop loan.'),
+('National Means-cum-Merit Scholarship', 'Scholarship for meritorious students of economically weaker sections studying in class 9-12.', 'Education', 'All', 13, 18, 150000, 'Must have scored above 55% in class 7 and family income below ₹1,50,000.'),
+('Sukanya Samriddhi Yojana', 'Small savings scheme for the financial security of the girl child.', 'Social Welfare', 'All', 0, 10, 999999999, 'Account can be opened for a girl child below 10 years by parent/guardian.');
